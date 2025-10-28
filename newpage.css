@@ -1,0 +1,144 @@
+:root {
+  --bg: #1c1c1e;
+  --display: #000;
+  --light: #f2f2f2;
+  --accent: #ff9500;
+  --button-bg: #2c2c2e;
+  --operator-bg: #ff9500;
+  --func-bg: #3a3a3c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial;
+  background: linear-gradient(180deg, #0b0b0b 0%, #151515 100%);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--light);
+}
+
+.container {
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.calculator {
+  width: 550px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(0,0,0,0.25));
+  border-radius: 25px;
+  padding: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+  display: flex;
+  flex-direction: column;
+}
+
+.screen {
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(196, 172, 172, 0.05);
+  margin-bottom: 15px;
+  text-align: right;
+}
+
+.subdisplay {
+  font-size: 26px;
+  color: #eee3e3;
+  min-height: 20px;
+}
+
+.display {
+  font-size: 48px;
+  font-weight: 600;
+  color: var(--light);
+  min-height: 60px;
+}
+
+.pad {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+button.btn {
+  height: 60px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  background: var(--button-bg);
+  color: var(--light);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button.btn:hover {
+  background: #121296;
+}
+
+button.btn.op {
+  background: var(--operator-bg);
+  color: white;
+}
+
+button.btn.clear {
+  background: #a5a5a5;
+  color: black;
+  
+}
+
+button.btn.func {
+  background: var(--func-bg);
+  background-color: #bf7753f5; 
+}
+
+button.btn:hover {
+  background: #121296;
+}
+
+button.btn.zero {
+  grid-column: span 1;
+  background-color: #ff9500;
+}
+
+button.btn.zero:hover{
+  background: #121296;
+}
+
+
+.dot{
+     height: 60px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  background: var(--button-bg);
+  color: var(--light);
+  cursor: pointer;
+  transition: 0.2s;
+  background-color: #ff9500;
+}
+
+.dot:hover{
+    background: #121296;
+}
+
+.alt{
+         height: 60px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  background: var(--button-bg);
+  color: var(--light);
+  cursor: pointer;
+  transition: 0.2s;
+  background-color:#B97351;
+}
